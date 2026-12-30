@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0-build12/Stone-0.apk",
-  "changelog": "Stone scratch se naya app: home, set logging, consistency, calorie, weight, settings - Task 1-20 complete.",
-  "sha256": "fcccae7aebe923a7382da5760a817128640bf994e727e83387cc549c6f8be3fe"
+  "versionCode": 13,
+  "versionName": "0.0.1",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.0.1/Stone-0.0.1.apk",
+  "changelog": "Improvement round: sahi font, spacing, smoothness, log file, inbuilt updater, crash report, Lucide icons, naya logo.",
+  "sha256": "6185a1f76a360ad466bbf4406c710fb563f0d5a500371d5c7f14ece40e75a86d"
 }

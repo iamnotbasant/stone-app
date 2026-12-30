@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.1.0/Stone-0.1.0.apk",
-  "changelog": "Heat/calorie home cleanup, More, Analytics, create routine, sound, rest fix",
-  "sha256": "bd9eef51d334224dc25c1a36b15cc30933c2c29b041a4616924ead26f39ae2f3"
+  "versionCode": 15,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.2.0/Stone-0.2.0.apk",
+  "changelog": "Heart remove, poora week, long press menu, More graph, Analytics 3D body, set Failure/Skip",
+  "sha256": "786ec1f7cbb6d34517bb3593e016f11bb41e6072c23b106a88f19d9a47911312"
 }

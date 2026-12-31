@@ -1,7 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.3.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.3.0/Stone-0.3.0.apk",
-  "changelog": "Rest card sirf aaj neela, particle 4 tap explode, More calorie dial + dumbbell/kettlebell, edit gear icon",
-  "sha256": "d86b04779f128ac811701620489d0bdbd26b5aec8bf48de2c50f89048db64da7"
+  "versionCode": 17,
+  "versionName": "0.4.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.4.0/Stone-0.4.0.apk",
+  "sha256": "77aec36910f40fbe880652ba7c2039af8af0f5fc132e940a4bbd3e7168c1d69a",
+  "sizeBytes": 15658744,
+  "changelog": "New exercise demos, workout sync, routine controls, weekly sharing and a cleaner Home."
 }

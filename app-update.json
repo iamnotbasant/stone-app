@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.6.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.6.0/Stone-0.6.0.apk",
-  "sha256": "0202f7c16414dae69b564f7b07f57a382950e3184bcc0f03cb48dfcf7fb6d3cc",
-  "sizeBytes": 15822584,
-  "changelog": "Recording fixes: Home weight graph, particle 5, blank card size, body measurement history, Analytics and share cards, set swipe, cards, overlap fix, smooth Nuvio-style nav."
+  "versionCode": 20,
+  "versionName": "0.7.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.7.0/Stone-0.7.0.apk",
+  "sha256": "676a3c873fb9cea32c1bb57a3e44fb19f6efaa8a62660276dd5893162cd0765d",
+  "sizeBytes": 15915812,
+  "changelog": "Exercise types: bodyweight sirf reps, timer me stopwatch/timer dono, weighted waisa hi. Purane tracker wali calisthenics exercise list, Neck/Abductors/Upper Back muscle add. UP NEXT, scroll aur left-count fix. Naya app icon: bas stone."
 }

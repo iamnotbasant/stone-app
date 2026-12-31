@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.5.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.5.0/Stone-0.5.0.apk",
-  "sha256": "1095912f411617cf717cbaebb21f1c1dab247beb71d9ec5da9c95549091c9eed",
-  "sizeBytes": 15757048,
-  "changelog": "Set logging like the reference video, big Home weight graph, full particle 3D body, cleaner Analytics, blank workout, data export/import."
+  "versionCode": 19,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.6.0/Stone-0.6.0.apk",
+  "sha256": "0202f7c16414dae69b564f7b07f57a382950e3184bcc0f03cb48dfcf7fb6d3cc",
+  "sizeBytes": 15822584,
+  "changelog": "Recording fixes: Home weight graph, particle 5, blank card size, body measurement history, Analytics and share cards, set swipe, cards, overlap fix, smooth Nuvio-style nav."
 }

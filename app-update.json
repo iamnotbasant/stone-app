@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.2.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.2.0/Stone-0.2.0.apk",
-  "changelog": "Heart remove, poora week, long press menu, More graph, Analytics 3D body, set Failure/Skip",
-  "sha256": "786ec1f7cbb6d34517bb3593e016f11bb41e6072c23b106a88f19d9a47911312"
+  "versionCode": 16,
+  "versionName": "0.3.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.3.0/Stone-0.3.0.apk",
+  "changelog": "Rest card sirf aaj neela, particle 4 tap explode, More calorie dial + dumbbell/kettlebell, edit gear icon",
+  "sha256": "d86b04779f128ac811701620489d0bdbd26b5aec8bf48de2c50f89048db64da7"
 }

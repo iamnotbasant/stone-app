@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.4.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.4.0/Stone-0.4.0.apk",
-  "sha256": "77aec36910f40fbe880652ba7c2039af8af0f5fc132e940a4bbd3e7168c1d69a",
-  "sizeBytes": 15658744,
-  "changelog": "New exercise demos, workout sync, routine controls, weekly sharing and a cleaner Home."
+  "versionCode": 18,
+  "versionName": "0.5.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.5.0/Stone-0.5.0.apk",
+  "sha256": "1095912f411617cf717cbaebb21f1c1dab247beb71d9ec5da9c95549091c9eed",
+  "sizeBytes": 15757048,
+  "changelog": "Set logging like the reference video, big Home weight graph, full particle 3D body, cleaner Analytics, blank workout, data export/import."
 }

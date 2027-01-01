@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.8.1",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.8.1/Stone-0.8.1.apk",
-  "sha256": "f0de8399cec7f6ce6f3f731923c3bf126498649273d9b3a0f9790ce76fb3d26f",
+  "versionCode": 25,
+  "versionName": "0.8.2",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.8.2/Stone-0.8.2.apk",
+  "sha256": "11f914e37c0a3bde4c39b1a80c380351ad097c0239cc62555b6c755e4fbb1928",
   "sizeBytes": 16096056,
-  "changelog": "Start fresh fix: timeout par rukna band, lamba time, dobara try, ek fail ho to baaki delete jaari, sirf login user ka data delete, backup wala step gaya seedha saaf. Home weight graph aur swipe-up photo overlap fix. Naya update aate hi home screen par update dialog aa jayega."
+  "changelog": "Profile button pehle tap par khulega, app me haptic add."
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.7.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.7.0/Stone-0.7.0.apk",
-  "sha256": "676a3c873fb9cea32c1bb57a3e44fb19f6efaa8a62660276dd5893162cd0765d",
-  "sizeBytes": 15915812,
-  "changelog": "Exercise types: bodyweight sirf reps, timer me stopwatch/timer dono, weighted waisa hi. Purane tracker wali calisthenics exercise list, Neck/Abductors/Upper Back muscle add. UP NEXT, scroll aur left-count fix. Naya app icon: bas stone."
+  "versionCode": 21,
+  "versionName": "0.7.1",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.7.1/Stone-0.7.1.apk",
+  "sha256": "c51983101d642510823b1a0c3720b3292d65a9835d805b5dd79b45a37ca8c48b",
+  "sizeBytes": 15932196,
+  "changelog": "Fix: reps wali exercise (squats, lunges, glute bridges) wapas reps me, 419 sec wala galat number gaya. Timer screen reference jaisi: Stopwatch / Goal Timer, SET aur TIME column, har set ke saamne play button aur sec dabba, PREV/DONE column nahi."
 }

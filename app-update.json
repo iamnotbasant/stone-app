@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "0.7.2",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.7.2/Stone-0.7.2.apk",
-  "sha256": "1bba7b2de7fbcee97d270dbe15d7d42cc2479522d70aef339c1ad8ebf7c5e526",
-  "sizeBytes": 15948580,
-  "changelog": "Timer screen reps wali jaisi saaf. Khali set me reps apne aap nahi aayenge. Workout ka samay peeche save hota hai, screen par bas start time aur total time. Sets by Muscle me timer exercise ke second bhi dikhenge, jaise Core 3 sets 90 sec."
+  "versionCode": 23,
+  "versionName": "0.8.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.8.0/Stone-0.8.0.apk",
+  "sha256": "74cb8b1f08e08717c433f8c72e1d500e6fcca6ca5843d04d45a5a2c1ce7ddc2f",
+  "sizeBytes": 16079672,
+  "changelog": "Naya package com.basant.stone \u2014 ye purani app ke upar update nahi, alag nayi app install hogi. Settings me Start fresh: pehle backup, fir purana data saaf, sirf Basant account, Push Mon/Thu Pull Tue/Fri Legs Wed/Sat Sun rest, L1 ki 4-4 exercise target ke saath (Push-up 3x15, Pull-up 3x8, Split squat 3x12/leg aadi). User create/manage, routine edit/delete, exercise target complete par green chip, target se zyada par full colour."
 }

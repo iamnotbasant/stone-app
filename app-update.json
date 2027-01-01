@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "0.8.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.8.0/Stone-0.8.0.apk",
-  "sha256": "74cb8b1f08e08717c433f8c72e1d500e6fcca6ca5843d04d45a5a2c1ce7ddc2f",
-  "sizeBytes": 16079672,
-  "changelog": "Naya package com.basant.stone \u2014 ye purani app ke upar update nahi, alag nayi app install hogi. Settings me Start fresh: pehle backup, fir purana data saaf, sirf Basant account, Push Mon/Thu Pull Tue/Fri Legs Wed/Sat Sun rest, L1 ki 4-4 exercise target ke saath (Push-up 3x15, Pull-up 3x8, Split squat 3x12/leg aadi). User create/manage, routine edit/delete, exercise target complete par green chip, target se zyada par full colour."
+  "versionCode": 24,
+  "versionName": "0.8.1",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.8.1/Stone-0.8.1.apk",
+  "sha256": "f0de8399cec7f6ce6f3f731923c3bf126498649273d9b3a0f9790ce76fb3d26f",
+  "sizeBytes": 16096056,
+  "changelog": "Start fresh fix: timeout par rukna band, lamba time, dobara try, ek fail ho to baaki delete jaari, sirf login user ka data delete, backup wala step gaya seedha saaf. Home weight graph aur swipe-up photo overlap fix. Naya update aate hi home screen par update dialog aa jayega."
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "0.7.1",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.7.1/Stone-0.7.1.apk",
-  "sha256": "c51983101d642510823b1a0c3720b3292d65a9835d805b5dd79b45a37ca8c48b",
-  "sizeBytes": 15932196,
-  "changelog": "Fix: reps wali exercise (squats, lunges, glute bridges) wapas reps me, 419 sec wala galat number gaya. Timer screen reference jaisi: Stopwatch / Goal Timer, SET aur TIME column, har set ke saamne play button aur sec dabba, PREV/DONE column nahi."
+  "versionCode": 22,
+  "versionName": "0.7.2",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.7.2/Stone-0.7.2.apk",
+  "sha256": "1bba7b2de7fbcee97d270dbe15d7d42cc2479522d70aef339c1ad8ebf7c5e526",
+  "sizeBytes": 15948580,
+  "changelog": "Timer screen reps wali jaisi saaf. Khali set me reps apne aap nahi aayenge. Workout ka samay peeche save hota hai, screen par bas start time aur total time. Sets by Muscle me timer exercise ke second bhi dikhenge, jaise Core 3 sets 90 sec."
 }

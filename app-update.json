@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.9.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.9.0/Stone-0.9.0.apk",
-  "sha256": "125f4c3679201ed3958159d6b368b34bfee09b20b2313e5ada72964415886177",
-  "sizeBytes": 16096056,
-  "changelog": "Set logging aur rest order sudhaare. Routine targets, weight, charts aur backup preview ab zyada saaf hain."
+  "versionCode": 30,
+  "versionName": "0.10.2",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.10.2/Stone-0.10.2.apk",
+  "sha256": "7f43d003802e918e658526ef7bb6432902d2c339d232b508cc5a6b678833afd9",
+  "sizeBytes": 16074068,
+  "changelog": "Home par compact workout link, share cards par dots aur set numbers ka purana style. Workout log se extra heading aur counter hata diye."
 }

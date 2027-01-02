@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "0.8.3",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.8.3/Stone-0.8.3.apk",
-  "sha256": "8435511fc6ce3333097ee2ecc27f555d68105e7971eca889a387bf595a5e3a40",
-  "sizeBytes": 16096052,
-  "changelog": "Wazan ab do decimal tak dikhega, 48.65 matlab 48.65 hi."
+  "versionCode": 27,
+  "versionName": "0.9.0",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.9.0/Stone-0.9.0.apk",
+  "sha256": "125f4c3679201ed3958159d6b368b34bfee09b20b2313e5ada72964415886177",
+  "sizeBytes": 16096056,
+  "changelog": "Set logging aur rest order sudhaare. Routine targets, weight, charts aur backup preview ab zyada saaf hain."
 }

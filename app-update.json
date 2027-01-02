@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "0.11.0",
-  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.11.0/Stone-0.11.0.apk",
-  "sha256": "6c847b8ba5ed3c4a824cd04de698f75741ebe64ad4bbfa439c648f0287f4788b",
+  "versionCode": 32,
+  "versionName": "0.11.1",
+  "apkUrl": "https://github.com/iamnotbasant/stone-app/releases/download/v0.11.1/Stone-0.11.1.apk",
+  "sha256": "e028c427c957921998abbeca2d35f9182f489980652f3b84b754f3b22c884202",
   "sizeBytes": 16108064,
-  "changelog": "Target tag hataye, dialler pichli value par khulega, dialler sound aur workout notification add. Weight graph me All section, graph poora bada dikhega. Home par total exercises wala number, Settings Appearance se badlo. Schedule par total workouts, bade number apne aap fit. More page particle me nayi cheezein."
+  "changelog": "Settings Appearance baaki settings jaisa. Saari exercises ke muscle group sahi kiye, faltu muscle hataye. Exercises page crash fix."
 }
